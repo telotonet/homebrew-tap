@@ -27,7 +27,7 @@ class Rustytop < Formula
   end
 
   def install
-    bin.install Dir["*/rustytop"].first => "rustytop"
+    bin.install "rustytop"
   end
 
   test do
