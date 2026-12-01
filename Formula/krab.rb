@@ -1,18 +1,18 @@
 class Krab < Formula
   desc "5 MiB kubelet for real Kubernetes: a worker node for k3s and kubeadm on 1 GB machines"
   homepage "https://github.com/telotonet/krabkube"
-  version "0.2.2"
+  version "0.2.3"
   license "MIT"
 
   depends_on :linux
 
   on_arm do
-    url "https://github.com/telotonet/krabkube/releases/download/v0.2.2/krab-v0.2.2-aarch64-unknown-linux-musl.tar.gz"
-    sha256 "415d45cc2218e3ac3f7930bb9730209883c75c5120693451c18a15895580ca42"
+    url "https://github.com/telotonet/krabkube/releases/download/v0.2.3/krab-v0.2.3-aarch64-unknown-linux-musl.tar.gz"
+    sha256 "01a7d810f5cc67ea60571fb4679631a6e5a84c1fdf4c5431f2ab95322937429e"
   end
   on_intel do
-    url "https://github.com/telotonet/krabkube/releases/download/v0.2.2/krab-v0.2.2-x86_64-unknown-linux-musl.tar.gz"
-    sha256 "ba63e39aacec9fd1252801d239be009f48b03249256cd0b7e77779ed72067cbb"
+    url "https://github.com/telotonet/krabkube/releases/download/v0.2.3/krab-v0.2.3-x86_64-unknown-linux-musl.tar.gz"
+    sha256 "2a111aeada6a1aa35ec45b45491be9f4ede60d4177651cf1ce8b8937a26f46cc"
   end
 
   def install
