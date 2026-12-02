@@ -1,5 +1,5 @@
 class Krab < Formula
-  desc "5 MiB kubelet for real Kubernetes: a worker node for k3s and kubeadm on 1 GB machines"
+  desc "Lightweight Kubernetes worker agent for low-powered machines"
   homepage "https://github.com/telotonet/krabkube"
   version "0.2.5"
   license "MIT"
