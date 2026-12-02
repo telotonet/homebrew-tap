@@ -1,18 +1,18 @@
 class Krab < Formula
   desc "Lightweight Kubernetes worker agent for low-powered machines"
   homepage "https://github.com/telotonet/krabkube"
-  version "0.2.5"
+  version "0.2.6"
   license "MIT"
 
   depends_on :linux
 
   on_arm do
-    url "https://github.com/telotonet/krabkube/releases/download/v0.2.5/krab-v0.2.5-aarch64-unknown-linux-musl.tar.gz"
-    sha256 "8e676df5053ad439156d2cf00a4158c806a8150d04bc0a86e1e534840f92ce9d"
+    url "https://github.com/telotonet/krabkube/releases/download/v0.2.6/krab-v0.2.6-aarch64-unknown-linux-musl.tar.gz"
+    sha256 "7fbeab8a61a4aa4534bca07723bce255585422985510035d7bb49b8d8257e86d"
   end
   on_intel do
-    url "https://github.com/telotonet/krabkube/releases/download/v0.2.5/krab-v0.2.5-x86_64-unknown-linux-musl.tar.gz"
-    sha256 "e06030e9c2eee19fd26a228bb789c0688a0c28e5a70e397577c9e6e18c6d18aa"
+    url "https://github.com/telotonet/krabkube/releases/download/v0.2.6/krab-v0.2.6-x86_64-unknown-linux-musl.tar.gz"
+    sha256 "f654f7d7e8d835af894c66c6ce3d78538266bee7510f59f29b86a06e18427e6e"
   end
 
   def install
